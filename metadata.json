@@ -1,0 +1,8 @@
+{
+  "name": "nx Social Connect",
+  "description": "A high-performance social media application with real-time features, Facebook-style UI, Telegram notifications, and advanced admin controls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
